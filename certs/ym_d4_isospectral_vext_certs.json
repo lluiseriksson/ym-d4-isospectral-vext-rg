@@ -1,0 +1,122 @@
+{
+  "ast_audit": {
+    "float_calls": 0,
+    "float_literals": 0,
+    "pass": true
+  },
+  "certificates": [
+    {
+      "data": {
+        "C4_isotropic_coeff": 48,
+        "D4_roots": 24,
+        "D4_triangles_at_origin": 96,
+        "T24_iso_coeffs": [
+          "80",
+          "40"
+        ],
+        "T33_iso_coeffs": [
+          "48",
+          "24"
+        ],
+        "all_4096_components_zero_residual": true
+      },
+      "name": "CERT-1-D4-EXACT-O4-ISOTROPY-4096",
+      "pass": true,
+      "sha256": "8730499df4c279c0"
+    },
+    {
+      "data": {
+        "cell16_Tr_H_T_inv": "257/24",
+        "cell16_V_E_F_P": [
+          8,
+          24,
+          17,
+          32
+        ],
+        "cell16_lambda_min_gt_311_1000": true,
+        "cell16_max_diag_inv": "1",
+        "long_root_mirrors_zero_asym_straddle": 12,
+        "short_root_mirrors_zero_straddle": 12
+      },
+      "name": "CERT-2-D4-24MIRROR-RP-AND-16CELL",
+      "pass": true,
+      "sha256": "c6901563059be3d4"
+    },
+    {
+      "data": {
+        "bc_su2_c1_partial_deg6": "-114871711/1698693120",
+        "bc_su2_c1_strictly_negative": true,
+        "vext_binomial_cancel_N2_to_15": true,
+        "vext_center_hessian": "-1/(N*(N-1))",
+        "vext_identity_hessian": "1/N"
+      },
+      "name": "CERT-3-VEXT-LINK-RP-AND-BC-OBSTRUCTION",
+      "pass": true,
+      "sha256": "05f4136b8847afb6"
+    },
+    {
+      "data": {
+        "super_hurwitz_N2_N3_N4_N6": [
+          "(0,1/2)",
+          "(1/8,1/2)",
+          "(1/4,1/2)",
+          "(3/8,1/2)"
+        ],
+        "super_hurwitz_N5_witness_alpha": "1/3",
+        "tropical_corridor_lb_V100": "193/2000"
+      },
+      "name": "CERT-4-SUPER-HURWITZ-TROPICAL-CORRIDOR",
+      "pass": true,
+      "sha256": "27dc1900ebf2ae1a"
+    },
+    {
+      "data": {
+        "B0_frob_sq": "2101/3600",
+        "B1_frob_compression_gt_100x": true,
+        "cayley_unitary_exact_Q": true,
+        "sw_O_g4_remainder_exact_Q": true,
+        "uv_cutoff_free_B1_exact_Q": true
+      },
+      "name": "CERT-5-CAYLEY-SYLVESTER-4X4-EXACT",
+      "pass": true,
+      "sha256": "20275cadbace9a0a"
+    },
+    {
+      "data": {
+        "ALT_combinatorial_L2_to_20": true,
+        "L3_exact_trace_identity_val": "242466767/7776000",
+        "SU2_KS_commutator_N2_to_12": true
+      },
+      "name": "CERT-6-ALT-ALL-L-AND-KS-COMMUTATOR",
+      "pass": true,
+      "sha256": "510f0e55e6cd0c93"
+    },
+    {
+      "data": {
+        "b2_thooft_shift": "-1/4 - 1/(48*gamma)",
+        "gue_nonplanar_exact_cancel_5N2": true,
+        "killing_and_quartic_vandermonde_N2_to_8": true,
+        "mk4d_2loop_b1_eq_b0_sq": true
+      },
+      "name": "CERT-7-SUN-MK4D-2LOOP-PLANAR-DPP",
+      "pass": true,
+      "sha256": "554384c8671c91f6"
+    },
+    {
+      "data": {
+        "kg_m1_exp_neg_delta_bracket": [
+          "381/1000",
+          "382/1000"
+        ],
+        "slepian_poly_annihilation_P6_r5": true,
+        "su2_2d_collar_prefactor": 32,
+        "su2_2d_universal_K1": 2
+      },
+      "name": "CERT-8-SLEPIAN-ANNIHILATION-AND-COLLAR-MI",
+      "pass": true,
+      "sha256": "64cdc17eae11198e"
+    }
+  ],
+  "master_sha256": "ee01eb8587bfee5f",
+  "overall_pass": true
+}
